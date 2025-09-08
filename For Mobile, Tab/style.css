@@ -49,6 +49,43 @@ html, body {
 }
 
 
+
+.back-top-wrapper {
+  position: fixed;
+  bottom: 8%;
+  right: 5%;
+  width: 55px;
+  height: 55px;
+  padding: 2.5px; /* This becomes the border thickness */
+  background: linear-gradient(to right, #000000, #000000);
+  border-radius: 50%;
+  z-index: 1000;
+  
+}
+
+.back-top-button {
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.back-top-button i {
+  font-size: 24px;
+  background: linear-gradient(to right, #030303, #000000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.3s ease-in-out;
+}
+
+.back-top-button:hover i {
+  opacity: 0.8;
+}
+
 .lightbox-link, .contact-links, .about-us-links {
   background-color: rgba(165, 42, 42, 0);
   position: absolute;
@@ -428,7 +465,7 @@ height: 7%;
 .toc-list a:hover,
 .toc-list a:focus {
     color: #0c0c0c;
-    background: #ecdd0a; /* dark green hover */
+    background: #fcb33e; /* dark green hover */
     transform: translateX(7px) scale(1.066);
 }
 
@@ -501,7 +538,7 @@ height: 7%;
 }
 
 .share-btn:hover {
-    background: #eef10e; /* lighter green on hover */
+    background: #fcb33e; /* lighter green on hover */
     box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
 }
 
@@ -587,11 +624,13 @@ height: 7%;
     border: none;
     border-radius: 8px;
     padding: 8px 14px;
-    font-size: 1em;
+    font-size: .8em;
     font-family: inherit;
     font-weight: 500;
     cursor: pointer;
     transition: background .18s, transform .18s;
+    width: 100px;
+    cursor: pointer;
 }
 
 .copy-link-btn:hover,
@@ -665,3 +704,21 @@ height: 7%;
     padding: 0;
     margin: 0;
 }
+.white-page {
+   /* default height */
+}
+
+
+
+@media (max-width: 500px) {
+  .white-page {
+    height: 70vh; /* for very small screens */
+  }
+}
+
+@media (min-width: 501px) {
+  .white-page {
+    height: 80vh; /* for screens above 500px */
+  }
+}
+

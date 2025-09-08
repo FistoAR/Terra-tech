@@ -330,3 +330,21 @@ document.addEventListener('keydown', e => {
 //     });
 //   });
 // });
+const revealImages = document.querySelectorAll(".revealimage img");
+
+revealImages.forEach((img, index) => {
+  gsap.from(img, {
+    scrollTrigger: {
+      trigger: img,
+      start: "top 95%",         // animation starts when img is 85% in viewport
+      toggleActions: "play none none reverse", 
+    },
+    opacity: 0,                // fade in
+    y: 60,                     // slide up slightly
+    duration: 0.5,               // normal speed (1s)
+    ease: "power2.out",        // smooth easing
+    delay: index * 0.015        // stagger if multiple images
+  });
+});
+
+

@@ -146,7 +146,7 @@
 .toc-list a:hover,
 .toc-list a:focus {
     color: #0c0c0c;
-    background: #ecdd0a; /* dark green hover */
+    background: #fcb33e; /* dark green hover */
     transform: translateX(7px) scale(1.066);
 }
 
@@ -255,7 +255,7 @@
 }
 
 .share-btn:hover {
-    background: #eef10e; /* lighter green on hover */
+    background: #fcb33e; /* lighter green on hover */
     box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
 }
 
